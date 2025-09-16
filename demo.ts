@@ -1,2 +1,4 @@
 
-let demo:string = "demo";
+let demo:string = "demo";  
+console.log(demo);
+export {};
